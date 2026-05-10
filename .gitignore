@@ -1,0 +1,19 @@
+# User-supplied savestates and ROMs (never committed)
+states/
+roms/
+
+# uv / Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# Tooling caches
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# OS
+.DS_Store
