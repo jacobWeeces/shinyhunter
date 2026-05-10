@@ -1,0 +1,10 @@
+name = "ralts-emerald-route102"
+game = "emerald"
+rom = "~/roms/emerald.gba"
+savestate = "../states/route102-ralts.ss1"
+target_species = "Ralts"
+fast_forward_ratio = 16.0
+instances = 8
+
+# Optional: layout = [{ x = 0, y = 0, w = 480, h = 320 }, ...]
+# If absent, layout.py auto-tiles 4x2 across non-main displays.
